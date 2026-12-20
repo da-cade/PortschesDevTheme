@@ -140,10 +140,10 @@
           "announcement_k94KyV": {
             "type": "announcement",
             "settings": {
-              "text": "Turn Your Collectibles into Cash at Our Buying Event, Nov. 10-12th!",
+              "text": "Last Minute Gifts? We got you! Open X-Mas Eve until 3pm",
               "text_alignment": "center",
-              "color_scheme": "inverse",
-              "link": "https://www.instagram.com/p/DfC3G2lATkW/"
+              "color_scheme": "accent-1",
+              "link": ""
             }
           },
           "announcement_NQAaHy": {
